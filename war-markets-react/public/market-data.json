@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-04T21:45:25.935Z",
+  "updatedAt": "2026-12-05T03:07:58.980Z",
   "source": "AV:11+CoinGecko:3",
   "assets": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 48148,
-      "change1d": -10.36,
-      "change7d": -18.63
+      "price": 43888,
+      "change1d": -16.25,
+      "change7d": -26.85
     },
     {
       "symbol": "GOLD",
@@ -89,16 +89,16 @@
     {
       "symbol": "ETH",
       "name": "Ethereum",
-      "price": 1508.12,
-      "change1d": -7.94,
-      "change7d": -7.99
+      "price": 1386.44,
+      "change1d": -13.22,
+      "change7d": -16.98
     },
     {
       "symbol": "SOL",
       "name": "Solana",
-      "price": 61.34,
-      "change1d": -11.61,
-      "change7d": -13.35
+      "price": 56.05,
+      "change1d": -18.32,
+      "change7d": -22.15
     }
   ]
 }
