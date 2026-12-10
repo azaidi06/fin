@@ -1,104 +1,104 @@
 {
-  "updatedAt": "2026-12-09T00:28:05.536Z",
+  "updatedAt": "2026-12-10T04:49:10.168Z",
   "source": "AV:11+CoinGecko:3",
   "assets": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 47435,
-      "change1d": 0.49,
-      "change7d": -20.97
+      "price": 48942,
+      "change1d": 3.12,
+      "change7d": -17.51
     },
     {
       "symbol": "GOLD",
       "name": "Gold (GLD)",
-      "price": 344.61,
-      "change1d": -0.51,
-      "change7d": 4.23
+      "price": 352.71,
+      "change1d": 2.35,
+      "change7d": 5.16
     },
     {
       "symbol": "NVDA",
       "name": "NVIDIA",
-      "price": 129.86,
-      "change1d": -0.77,
-      "change7d": -17.11
+      "price": 132.82,
+      "change1d": 2.28,
+      "change7d": -12.46
     },
     {
       "symbol": "TSLA",
       "name": "Tesla",
-      "price": 364.7,
-      "change1d": -0.93,
-      "change7d": -14.08
+      "price": 349.02,
+      "change1d": -4.3,
+      "change7d": -17.8
     },
     {
       "symbol": "META",
       "name": "Meta",
-      "price": 660.62,
-      "change1d": 1.54,
-      "change7d": 1.95
+      "price": 651.17,
+      "change1d": -1.43,
+      "change7d": 0.75
     },
     {
       "symbol": "GOOGL",
       "name": "Alphabet",
-      "price": 284.55,
-      "change1d": -1.11,
-      "change7d": -5.14
+      "price": 282.54,
+      "change1d": -0.71,
+      "change7d": -3.12
     },
     {
       "symbol": "AMD",
       "name": "AMD",
-      "price": 418.96,
-      "change1d": -2.27,
-      "change7d": -9.65
+      "price": 437.85,
+      "change1d": 4.51,
+      "change7d": -4.35
     },
     {
       "symbol": "AAOI",
       "name": "Applied Optoelectronics",
-      "price": 35.23,
-      "change1d": -0.63,
-      "change7d": -19.58
+      "price": 37.02,
+      "change1d": 5.1,
+      "change7d": -13.91
     },
     {
       "symbol": "AXTI",
       "name": "AXT Inc",
-      "price": 33.36,
-      "change1d": -1.07,
-      "change7d": -16.66
+      "price": 34.62,
+      "change1d": 3.78,
+      "change7d": -10.03
     },
     {
       "symbol": "AAPL",
       "name": "Apple",
-      "price": 354.05,
-      "change1d": 1.31,
-      "change7d": 0.81
+      "price": 352.27,
+      "change1d": -0.5,
+      "change7d": 0.38
     },
     {
       "symbol": "MSFT",
       "name": "Microsoft",
-      "price": 476.88,
-      "change1d": 3.99,
-      "change7d": 0.3
+      "price": 457.89,
+      "change1d": -3.98,
+      "change7d": -3.91
     },
     {
       "symbol": "AMZN",
       "name": "Amazon",
-      "price": 259.43,
-      "change1d": 1.63,
-      "change7d": -1.16
+      "price": 257.55,
+      "change1d": -0.72,
+      "change7d": -1.87
     },
     {
       "symbol": "ETH",
       "name": "Ethereum",
-      "price": 1432.82,
-      "change1d": -0.38,
-      "change7d": -14.05
+      "price": 1483.83,
+      "change1d": 4.46,
+      "change7d": -10.71
     },
     {
       "symbol": "SOL",
       "name": "Solana",
-      "price": 59.94,
-      "change1d": 1.15,
-      "change7d": -17.59
+      "price": 61.09,
+      "change1d": 2.56,
+      "change7d": -14.29
     }
   ]
 }
