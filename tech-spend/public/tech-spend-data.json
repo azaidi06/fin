@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T00:01:47.578Z",
+  "updatedAt": "2026-12-16T01:46:53.037Z",
   "source": "SEC-EDGAR",
   "companies": [
     {
@@ -8880,6 +8880,14 @@
               "value": 2401000000,
               "valueBillions": 2.4,
               "endDate": "2026-08-31"
+            },
+            {
+              "period": "CY2026Q4",
+              "calendarYear": 2026,
+              "calendarQuarter": 4,
+              "value": 2524000000,
+              "valueBillions": 2.52,
+              "endDate": "2026-11-30"
             }
           ],
           "annual": [
@@ -9028,12 +9036,12 @@
             }
           ],
           "latestQuarter": {
-            "period": "CY2026Q3",
+            "period": "CY2026Q4",
             "calendarYear": 2026,
-            "calendarQuarter": 3,
-            "value": 2401000000,
-            "valueBillions": 2.4,
-            "endDate": "2026-08-31"
+            "calendarQuarter": 4,
+            "value": 2524000000,
+            "valueBillions": 2.52,
+            "endDate": "2026-11-30"
           },
           "latestAnnual": {
             "period": "CY2025",
@@ -9487,6 +9495,14 @@
               "value": 2187000000,
               "valueBillions": 2.19,
               "endDate": "2026-08-31"
+            },
+            {
+              "period": "CY2026Q4",
+              "calendarYear": 2026,
+              "calendarQuarter": 4,
+              "value": 2248000000,
+              "valueBillions": 2.25,
+              "endDate": "2026-11-30"
             }
           ],
           "annual": [
@@ -9643,12 +9659,12 @@
             }
           ],
           "latestQuarter": {
-            "period": "CY2026Q3",
+            "period": "CY2026Q4",
             "calendarYear": 2026,
-            "calendarQuarter": 3,
-            "value": 2187000000,
-            "valueBillions": 2.19,
-            "endDate": "2026-08-31"
+            "calendarQuarter": 4,
+            "value": 2248000000,
+            "valueBillions": 2.25,
+            "endDate": "2026-11-30"
           },
           "latestAnnual": {
             "period": "CY2025",
